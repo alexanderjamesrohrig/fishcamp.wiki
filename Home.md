@@ -1,1 +1,1 @@
-Welcome to the fishcamp wiki!
+fishcamp
