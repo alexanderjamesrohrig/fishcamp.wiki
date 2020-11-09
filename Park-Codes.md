@@ -47,6 +47,15 @@
 * Biscayne - bisc
 * Black Canyon of the Gunnison - blca
 * Blackstone River Valley - blrv
-* Blue Ridge - blri
-* Blue Ridge - blrn
+* Blue Ridge (Parkway) - blri
+* Blue Ridge (National Heritage Area) - blrn
 * Bluestone - blue
+* Booker T Washington - bowa
+* Boston - bost
+* Boston African American - boaf
+* Boston Harbor Islands - boha
+* Brices Cross Roads - brcr
+* Brown v. Board of Education - brvb
+* Bryce Canyon - brca
+* Buck Island Reef - buis
+* Buffalo - buff
