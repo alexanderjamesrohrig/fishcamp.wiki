@@ -79,3 +79,23 @@
 * Carl Sandburg Home - carl
 * Carlsbad Caverns - cave
 * Carter G. Woodson Home - cawo
+* Casa Grande Ruins - cagr
+* Castillo de San Marcos - casa
+* Castle Clinton - cacl
+* Castle Mountains - camo
+* Catoctin Mountain - cato
+* Cedar Breaks - cebr
+* Cedar Creek & Belle Grove - cebe
+* César E. Chávez - cech
+* Chaco Culture - chcu
+* Chamizal - cham
+* Channel Islands - chis
+* Charles Pinckney - chpi
+* Charles Young Buffalo Soldiers - chyo
+* Chattahoochee River - chat
+* Chesapeake & Ohio Canal - choh
+* Chesapeake Bay - cbpo
+* Chickamauga & Chattanooga - chch
+* Chicksaw - chic
+* Chiricahua - chir
+* Christiansted - chri
