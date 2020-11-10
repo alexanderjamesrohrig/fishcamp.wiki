@@ -59,3 +59,23 @@
 * Bryce Canyon - brca
 * Buck Island Reef - buis
 * Buffalo - buff
+* Cabrillo - cabr
+* California - cali
+* Camp Nelson - cane
+* Canaveral - cana
+* Cane River - crha
+* Cane River Creole - cari
+* Canyon de Chelly - cach
+* Canyonlands - cany
+* Cape Cod - caco
+* Cape Hatteras - caha
+* Cape Henry Memorial - came
+* Cape Krusenstern - cakr
+* Cape Lookout - calo
+* Capital Hill Parks - cahi
+* Capitol Reef - care
+* Captain John Smith Chesapeake - cajo
+* Capulin Volcano - cavo
+* Carl Sandburg Home - carl
+* Carlsbad Caverns - cave
+* Carter G. Woodson Home - cawo
