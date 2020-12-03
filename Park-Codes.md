@@ -99,3 +99,37 @@
 * Chicksaw - chic
 * Chiricahua - chir
 * Christiansted - chri
+* City of Rocks - ciro
+* Civil War Defenses of Washington - cwdw
+* Clara Barton - clba
+* Coal - coal
+* Colonial - colo
+* Colorado - colm
+* Congaree - cong
+* Constitution Gardens - coga
+* Coronado - coro
+* Cowpens - cowp
+* Crater Lake - crla
+* Craters of the Moon - crmo
+* Crossroads of the American Revolution - xrds
+* Cumberland Gap - cuga
+* Cumberland Island - cuis
+* Curecanti - cure
+* Cuyahoga Valley - cuva
+* David Berger - dabe
+* Dayton Aviation Heritage - daav
+* De Soto - deso
+* Death Valley - deva
+* Delaware & Lehigh - dele
+* Delaware Water Gap - dewa
+* Denali - dena
+* Devils Postpile - depo
+* Devils Tower - deto
+* Dinosaur - dino
+* Dry Tortugas - drto
+* Dwight D. Eisenhower - ddem
+* Ebey's Landing - ebla
+* Edgar Allan Poe - edal
+* Effigy Mounds - efmo
+* Eisenhower - eise
+* El Camino Real de los Tejas - elte
