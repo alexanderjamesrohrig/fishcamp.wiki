@@ -470,3 +470,13 @@
 * Tumacácori - tuma
 * Tupelo - tupe
 * Tuskegee Airmen - tuai
+* Tuskegee Institute - tuin
+* Tuzigoot - tuzi
+### U
+* Ulysses S Grant - ulsg
+* Upper Delaware - upde
+### V
+* Valles Caldera - vall
+* Valley Forge - vafo
+* Vanderbilt Mansion - vama
+* Vicksburg - vick
