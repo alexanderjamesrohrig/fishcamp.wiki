@@ -133,3 +133,28 @@
 * Effigy Mounds - efmo
 * Eisenhower - eise
 * El Camino Real de los Tejas - elte
+* El Malpais - elma
+* El Morro - elmo
+* Eleanor Roosevelt - elro
+* Ellis Island - elis
+* Erie Canalway - erie
+* Essex - esse
+* Eugene O'Neill - euon
+* Everglades - ever
+* Fallen Timbers Battlefield and Fort Miamis - fati
+* Federal Hall - feha
+* Fire Island - fiis
+* First Ladies - fila
+* First State - frst
+* Flight 93 - flni
+* Florissant Fossil Beds - flfo
+* Ford's Theatre - foth
+* Fort Bowie - fobo
+* Fort Davis - foda
+* Fort Donelson - fodo
+* Fort Dupont Park - fodu
+* Fort Foote - fofo
+* Fort Frederica - fofr
+* Fort Laramie - fola
+* Fort Larned - fols
+* Fort Matanzas - foma
