@@ -164,3 +164,25 @@
 * Fort Laramie - fola
 * Fort Larned - fols
 * Fort Matanzas - foma
+* Fort McHenry - fomc
+* Fort Monroe - fomr
+* Fort Necessity - fone
+* Fort Point - fopo
+* Fort Pulaski - fopu
+* Fort Raleigh - fora
+* Fort Scott - fosc
+* Fort Smith - fosm
+* Fort Stanwix - fost
+* Fort Sumter and Fort Moultrie - fosu
+* Fort Union - foun
+* Fort Union Trading Post - fous
+* Fort Vancouver - fova
+* Fort Washington - fowa
+* Fossil Butte - fobu
+* Franklin Delano Roosevelt Memorial - frde
+* Frederick Douglass - frdo
+* Frederick Law Olmsted - fria
+* Fredericksburg & Spotsylvania - frsp
+* Freedom Riders - frri
+* Friendship Hill - frhi
+### G
