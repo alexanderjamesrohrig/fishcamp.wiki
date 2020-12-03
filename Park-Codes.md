@@ -186,3 +186,168 @@
 * Freedom Riders - frri
 * Friendship Hill - frhi
 ### G
+* Gates of the Arctic - gaar
+* Gateway - gate
+* Gateway Arch - jeff
+* Gauley River - gari
+* General Grant - gegr
+* George Rogers Clark - gero
+* George Washington - gwmp
+* George Washington Birthplace - gewa
+* George Washington Carver - gwca
+* Gettysburg - gett
+* Gila Cliff Dwellings - gicl
+* Glacier - glac
+* Glacier Bay - glba
+* Glen Canyon - glca
+* Glen Echo - glec
+* Gloria Dei Church - glde
+* Golden Gate - goga
+* Golden Spike - gosp
+* Governors Island - gois
+* Grand Canyon - grca
+* Grand Canyon-Parashant - para
+* Grand Portage - grpo
+* Grand Teton - grte
+* Grant-Kohrs Ranch - grko
+* Great Basin - grba
+* Great Egg Harbor River - greg
+* Great Falls - grfa
+* Great Sand Dunes - grsa
+* Great Smoky Mountains - grsm
+* Green Springs - grsp
+* Greenbelt - gree
+* Guadalupe Mountains - gumo
+* Guilford Courthouse - guco
+* Gulf Islands - guis
+* Gullah/Geechee - guge
+### H
+* Hagerman Fossil Beds - hafo
+* Haleakalā - hale
+* Hamilton Grange - hagr
+* Hampton - hamp
+* Harmony Hall - haha
+* Harpers Ferry - hafe
+* Harriet Tubman - hart
+* Harriet Tubman Underground Railroad - hatu
+* Harry S Truman - hstr
+* Hawai'i Volcanoes - havo
+* Herbert Hoover - heho
+* Historic Jamestowne - jame
+* Home of Franklin D Roosevelt - hofr
+* Homestead - home
+* Honouliuli - hono
+* Hopewell Culture - hocu
+* Hopewell Furnace - hofu
+* Horseshoe Bend - hobe
+* Hot Springs - hosp
+* Hovenweep - hove
+* Hubbell Trading Post - hutr
+* Hudson River Valley - hurv
+### I
+* Iñupiat Heritage Center - inup
+* Ice Age - iatr
+* Ice Age Floods - iafl
+* Independence - inde
+* Indiana Dunes - indu
+* Isle Royale - isro
+### J
+* James A Garfield - jaga
+* Jean Lafitte - jela
+* Jewel Cave - jeca
+* Jimmy Carter - jica
+* John Day Fossil Beds - joda
+* John Fitzgerald Kennedy - jofi
+* John H. Chafee Blackstone River Valley - blac
+* John Muir - jomu
+* Johnstown Flood - jofl
+* Joshua Tree - jotr
+* Juan Bautista de Anza - juba
+### K
+* Kalaupapa - kala
+* Kaloko-Honokōhau - kaho
+* Katahdin Woods and Waters - kaww
+* Katmai - katm
+* Kenai Fjords - kefj
+* Kenilworth Park & Aquatic Gardens - keaq
+* Kennesaw Mountain - kemo
+* Keweenaw - kewe
+* Kings Mountain - kimo
+* Klondike Gold Rush - klgo
+* Klondike Gold Rush - Seattle Unit - klse
+* Knife River Indian Villages - knri
+* Kobuk Valley - kova
+* Korean War Veterans Memorial - kowa
+### L
+* Lake Clark - lacl
+* Lake Mead - lake
+* Lake Meredith - lamr
+* Lake Roosevelt - laro
+* Lassen Volcanic - lavo
+* Lava Beds - labe
+* LBJ Memorial Grove on the Potomac - lyba
+* Lewis & Clark - lecl
+* Lewis and Clark - lewi
+* Lincoln Boyhood - libo
+* Lincoln Home - liho
+* Lincoln Memorial - linc
+* Little Bighorn Battlefield - libi
+* Little River Canyon - liri
+* Little Rock Central High School - chsc
+* Longfellow House Washington's Headquarters - long
+* Lowell - lowe
+* Lower Delaware - lode
+* Lower East Side Tenement Museum - loea
+* Lyndon B Johnson - lyjo
+### M
+* Maggie L Walker - mawa
+* Maine Acadian Culture - maac
+* Mammoth Cave - maca
+* Manassas - mana
+* Manhattan Project - mapr
+* Manzanar - manz
+* Marsh - Billings - Rockefeller - mabi
+* Martin Luther King, Jr. - malu
+* Martin Luther King, Jr. Memorial - mlkm
+* Martin Van Buren - mava
+* Mary McLeod Bethune Council House - mamc
+* Mesa Verde - meve
+* Mill Springs Battlefield - misp
+* Minidoka - miin
+* Minute Man - mima
+* Minuteman Missile - mimi
+* Mississippi - miss
+* Mississippi Delta - mide
+* Mississippi Gulf - migu
+* Mississippi Hills - mihi
+* Missouri - mnrr
+* Mojave - moja
+* Monocacy - mono
+* Montezuma Castle - moca
+* Moores Creek - mocr
+* Mormon Pioneer - mopi
+* Morristown - morr
+* Motor Cities - auto
+* Mount Rainier - mora
+* Mount Rushmore - moru
+* Muir Woods - muwo
+* Muscle Shoals - mush
+### N
+* Natchez - natc
+* Natchez Trace (Parkway) - natr
+* Natchez Trace (National Scenic Trail) - natt
+* National Aviation - avia
+* National Capital Parks-East - nace
+* National Mall and Memorial Parks - nama
+* National Park of American Samoa - npsa
+* National Parks of New York Harbor - npnh
+* Natural Bridges - nabr
+* Navajo - nava
+* New Bedford Whaling - nebe
+* New England - neen
+* New Jersey Pinelands - pine
+* New Orleans Jazz - jazz
+* New River Gorge - neri
+* Nez Perce - nepe
+* Niagara Falls - nifa
+* Nicodemus - nico
