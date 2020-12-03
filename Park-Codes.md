@@ -391,3 +391,82 @@
 * Port Chicago Naval Magazine - poch
 * Potomac Heritage - pohe
 * Poverty Point - popo
+* President William Jefferson Clinton Birthplace Home - wicl
+* President's Park (White House) - whho
+* Presidio of San Francisco - prsf
+* Prince William Forest - prwi
+* Pu`ukoholā Heiau - puhe
+* Pullman - pull
+* Pu'uhonua o Hōnaunau - puho
+### R
+* Rainbow Bridge - rabr
+* Reconstruction Era - reer
+* Redwood - redw
+* Richmond - rich
+* Rio Grande - rigr
+* River Raisin - rira
+* Rivers of Steel - rist
+* Rock Creek - rocr
+* Rocky Mountain - romo
+* Roger Williams - rowi
+* Roosevelt Campobello - roca
+* Rosie the Riveter WWII Home Front - rori
+* Russell Cave - ruca
+### S
+* Sagamore Hill - sahi
+* Saguaro - sagu
+* Saint Croix - sacn
+* Saint Croix Island - sacr
+* Saint Paul's Church - sapa
+* Saint-Gaudens - saga
+* Salem Maritime - sama
+* Salinas Pueblo Missions - sapu
+* Salt River Bay - sari
+* San Antonio Missions - saan
+* San Francisco Maritime - safr
+* San Juan - saju
+* San Juan Island - sajh
+* Sand Creek Massacre - sand
+* Santa Fe - safe
+* Santa Monica Mountains - samo
+* Saratoga - sara
+* Saugus Iron Works - sair
+* Schuylkill River Valley - scrv
+* Scotts Bluff - scbl
+* Sequoia & Kings Canyon - semo
+* Shenandoah - shen
+* Shiloh - shil
+* Sitka - sitk
+* Sleeping Bear Dunes - slbe
+* South Carolina - soca
+* Springfield Armory - spar
+* Star-Spangled Banner - stsp
+* Statue of Liberty - stli
+* Ste. Geneviève - stge
+* Steamtown - stea
+* Stones River - stri
+* Stonewall - ston
+* Sunset Crater Volcano - sucr
+### T
+* Tallgrass Prairie - tapr
+* Tennessee Civil War - tecw
+* Thaddeus Kosciuszko - thko
+* The Last Green Valley - qush
+* Theodore Roosevelt - thro
+* Theodore Roosevelt Birthplace - thrb
+* Theodore Roosevelt Inaugural - thri
+* Theodore Roosevelt Island - this
+* Thomas Cole - thco
+* Thomas Edison - edis
+* Thomas Jefferson Memorial - thje
+* Thomas Stone - thst
+* Timpanogos Cave - tica
+* Timucuan - timu
+* Tonto - tont
+* Touro Synagogue - tosy
+* Trail of Tears - trte
+* Tule Lake - tule
+* Tule Springs Fossil Beds - tusk
+* Tumacácori - tuma
+* Tupelo - tupe
+* Tuskegee Airmen - tuai
